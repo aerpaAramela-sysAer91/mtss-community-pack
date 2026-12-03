@@ -1,0 +1,36 @@
+<svg xmlns="http://w3.org" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="hexBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091a2e"/>
+      <stop offset="100%" stop-color="#030a14"/>
+    </linearGradient>
+    <linearGradient id="vGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd54f"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hexágono exterior cian -->
+  <polygon points="64,6 116,36 116,92 64,122 12,92 12,36" fill="url(#hexBg)" stroke="#00f0ff" stroke-width="4.5"/>
+
+  <!-- Cámara superior de la cabeza -->
+  <path d="M53,34 L57,23 L71,23 L75,34 L70,36 L68,28 L60,28 L58,36 Z" fill="#ffffff"/>
+
+  <!-- Laterales del casco -->
+  <path d="M44,44 C34,56 32,74 37,93 L47,102 L47,80 L41,72 L42,58 L48,50 Z" fill="#ffffff"/>
+  <path d="M84,44 C94,56 96,74 91,93 L81,102 L81,80 L87,72 L86,58 L80,50 Z" fill="#ffffff"/>
+
+  <!-- Visera frontal y ojos cian -->
+  <polygon points="44,62 64,71 84,62 79,55 64,64 49,55" fill="#ffffff"/>
+  <polygon points="47,65 61,71 54,76 47,71" fill="#00f0ff"/>
+  <polygon points="81,65 67,71 74,76 81,71" fill="#00f0ff"/>
+
+  <!-- Mascarilla y barbilla -->
+  <polygon points="52,77 64,73 76,77 73,94 68,90 60,90 55,94" fill="#ffffff"/>
+  <polyline points="59,80 64,78 69,80" fill="none" stroke="#061220" stroke-width="2.2" stroke-linecap="round"/>
+  <polyline points="59,85 64,83 69,85" fill="none" stroke="#061220" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="60,92 68,92 67,104 61,104" fill="#ffffff"/>
+
+  <!-- Antena V-Fin dorada sobresaliendo por delante -->
+  <polygon points="64,66 20,26 23,23 58,48 53,22 57,21 64,45 71,21 75,22 70,48 105,23 108,26" fill="url(#vGold)" stroke="#050e1a" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>
