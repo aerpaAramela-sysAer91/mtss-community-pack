@@ -110,7 +110,15 @@
     "assets/cards/dx01/zaku ambush tactics.png": "assets/Cards/DX01/Zaku Ambush Tactics.png",
     "assets/cards/dx01/zeonic devotion.png": "assets/Cards/DX01/Zeonic Devotion.png",
     "assets/ms/gundam.png": "assets/MS/Gundam.png",
+    "assets/missions/azure fang.jpg": "assets/Missions/Azure Fang.jpg",
+    "assets/missions/operation gravedigger.jpg": "assets/Missions/Operation Gravedigger.jpg",
+    "assets/missions/operation lockdown.jpg": "assets/Missions/Operation Lockdown.jpg",
+    "assets/missions/sleeping leviathan.jpg": "assets/Missions/Sleeping Leviathan.jpg",
     "assets/site-logo.png": "assets/Site-logo.png",
+    "assets/tokens/garrison.png": "assets/Tokens/Garrison.png",
+    "assets/tokens/mystery.png": "assets/Tokens/Mystery.png",
+    "assets/tokens/objective.png": "assets/Tokens/Objective.png",
+    "assets/tokens/space mine.png": "assets/Tokens/Space Mine.png",
     "assets/units/gundam.png": "assets/Units/Gundam.png",
     "assets/favicon.png": "assets/favicon.png"
   }
